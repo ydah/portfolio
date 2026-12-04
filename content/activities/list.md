@@ -7,7 +7,7 @@ layout: activities
 
 ---
 
-[Works](#works) | [Talks](#talks) | [Articles](#articles) | [Affiliations](#affiliations) | [Contributing to conferences](#contributing-to-conferences) | [Skills](#skills) | [Certifications](#certifications) | [Professional career](#professional-career)
+[Works](#works) | [Recognition](#recognition) | [Talks](#talks) | [Articles](#articles) | [Affiliations](#affiliations) | [Contributing to conferences](#contributing-to-conferences) | [Skills](#skills) | [Certifications](#certifications) | [Professional career](#professional-career)
 
 ## Works
 
@@ -107,6 +107,14 @@ Author/Maintainer (2024.11 - present)
 Author/Maintainer (2025.1 - present)
 
 - 🛤️ A tiny Ruby+SVG library for drawing railroad syntax diagrams like JSON.org.
+
+## Recognition
+
+---
+
+### [Ruby Prize 2026](https://rubyprize.jp/) — Finalist
+
+The committee cited my work organizing regional Ruby conferences and local meetups, bringing RubyKaja to Sekigahara RubyKaigi, maintaining open source projects, and speaking at conferences.
 
 ## Talks
 
