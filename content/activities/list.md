@@ -309,6 +309,10 @@ April 2024 - present
 
 ---
 
+- PicoRubyKaigi 2026 Assemble Organizer  
+  https://picorubykaigi.org/2026/team/
+- Kaigi on Rails 2026 Organizer  
+  https://kaigionrails.org/2026/team/
 - KansaiRubyKaigi09 Chief Organizer / Designer  
   https://regional.rubykaigi.org/kansai09/
 - SekigaharaRubyKaigi01 Chief Organizer  
