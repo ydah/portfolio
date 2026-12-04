@@ -184,9 +184,21 @@ Author/Maintainer (2025.1 - present)
 
 ---
 
+- Ruby Prize 2026の最終ノミネート者としてydahが選ばれました  
+  SmartHR Tech Blog (2026.12)  
+  https://tech.smarthr.jp/entry/2026/12/02/160000
+- YAPCをたどる ー最後のYAPC::Japanを前に、登壇者の実践知を予習  
+  Findy Media (2026.11)  
+  https://findy-code.io/media/articles/feature-2611
 - 関西Ruby会議09 チーフオーガナイザーの ydah さんにタイムテーブルを解説してもらいました  
   SmartHR Tech Blog (2026.07)  
   https://tech.smarthr.jp/entry/2026/07/10/170000
+- RubyKaigi 2026にSmartHRから3名が登壇しました（osyoyu、udzuraとの共著）  
+  SmartHR Tech Blog (2026.06)  
+  https://tech.smarthr.jp/entry/2026/06/30/143000
+- 関ケ原Ruby会議01運営インタビュー  
+  SmartHR Tech Blog (2026.05)  
+  [前編「Rubyの衆、何ゆえ“天下分け目の地”へ馳せ参ずるや」](https://tech.smarthr.jp/entry/2026/05/14/153000)・[後編「RubyKaja、東西の武将、合戦、そして宴へ」](https://tech.smarthr.jp/entry/2026/05/21/153000)
 - Rubyをたどる──コミッター・OSS・コミュニティから読み解く記事6選  
   Findy Media (2026.04)  
   https://findy-code.io/media/articles/feature-2604
@@ -207,7 +219,7 @@ Author/Maintainer (2025.1 - present)
   https://tech.smarthr.jp/entry/2025/11/26/100000
 - 「あなたのキャリアのなかで、特に印象に残るPull Requestは何ですか？」著名エンジニアの方々に聞いた〖第四弾〗  
   Findy Engineer Lab (2025.11)  
-  https://findy-code.io/engineer-lab/pullrequest-memory04
+  https://findy-code.io/media/articles/pullrequest-memory04
 - すべては1杯のビールから、 偶然の出会いが切り拓いたRuby パーサー開発の道  
   Findy Media (2025.08)  
   <https://findy-code.io/media/articles/codesidechat-ydah_>
