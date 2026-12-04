@@ -112,6 +112,16 @@ Author/Maintainer (2025.1 - present)
 
 ---
 
+- Yudai Takada: 今夜くらべてみました「Perl・Ruby・PHP」 〜 文法ファイルから見る構文の裏側 〜  
+  YAPC::Tokyo 2026 (2026.11) [Slide](https://speakerdeck.com/ydah/tonight-we-compare-perl-ruby-and-php), [Event page](https://fortee.jp/yapc-tokyo-2026/proposal/e4019609-0a73-4809-9403-0dd5f99b4834)
+- Yudai Takada: gem install と require のむこうがわ  
+  北陸Ruby会議02 (2026.11) [Slide](https://speakerdeck.com/ydah/beyond-gem-install-and-require), [Event page](https://regional.rubykaigi.org/hokuriku02/)
+- Yudai Takada: $ brew update  
+  PicoRubyKaigi 2026 Assemble (2026.10) [Event page](https://picorubykaigi.org/2026/schedule/ydah/)
+- Yudai Takada: Ractor完全理解2026  
+  第92回 Ruby関西 勉強会 (2026.09) [Event page](https://rubykansai.doorkeeper.jp/events/199034), [Report](https://tech.smarthr.jp/entry/2026/09/30/170000)
+- Yudai Takada: PSLR(1)  
+  RubyKaigi 2026 follow up (2026.09) [Event page](https://rhc.connpass.com/event/392503/), [Report](https://tech.smarthr.jp/entry/2026/10/01/140512)
 - Yudai Takada: わからない話を追いかけたら、プログラミング言語を作る側にいた  
   きのこカンファレンス 2026 in 関西 (2026.08) [Slide](https://speakerdeck.com/ydah/ended-up-on-the-side-of-creating-ruby)
 - Yudai Takada: Rubyで音を視る  
